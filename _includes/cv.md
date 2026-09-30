@@ -27,6 +27,14 @@
 ## {% if page.lang == "ja" %}フェローシップ{% else %}Fellowships{% endif %}
 
 {% if page.lang == "ja" %}
+- **2027年4月 – 2030年3月**  
+  [日本学術振興会特別研究員-DC1](https://www.jsps.go.jp/j-pd/)
+{% else %}
+- **Apr. 2027 – Mar. 2030**  
+  [Research Fellowship for Young Scientists (DC1), Japan Society for the Promotion of Science](https://www.jsps.go.jp/j-pd/)
+{% endif %}
+
+{% if page.lang == "ja" %}
 - **2025年7月 – 2030年3月**  
   [東京大学先進基礎科学推進国際卓越大学院教育プログラム](https://wings-abc.c.u-tokyo.ac.jp/)
 {% else %}
