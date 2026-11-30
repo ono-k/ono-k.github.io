@@ -8,6 +8,12 @@
 
 ## {% if page.lang == "ja" %}口頭発表{% else %}Oral presentations{% endif %}
 
+- "Information Thermodynamics in Generalized Probabilistic Theories"  
+  [Mathematics of Quantum Information Science](https://sites.google.com/view/kyoto-mqis/),
+  {% if page.lang == "ja" %} 京都大学, 2026年11月
+  {% else %} Kyoto University, Japan, Nov. 2026
+  {% endif %}
+
 - "一般確率論における情報熱力学"  
   [日本物理学会 第81回年次大会](https://www.jps.or.jp/activities/meetings/annual/annual-index.php),
   {% if page.lang == "ja" %} 東京大学, 2026年8月
