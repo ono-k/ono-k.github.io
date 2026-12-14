@@ -1,5 +1,5 @@
-- **Entropic derivations of composition rule, spectrality, and quantum theory from intersubjective observables**
-  Hayato Arai, <u>Koki Ono</u>, Shun Umekawa
+- **Entropic derivations of composition rule, spectrality, and quantum theory from intersubjective observables**  
+  Hayato Arai, <u>Koki Ono</u>, Shun Umekawa  
   [arXiv:2612.11629](https://arxiv.org/abs/2612.11629) (2026)
 
 - **Scaling-optimal purification of noisy qubit unitary channels**  
