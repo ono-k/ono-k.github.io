@@ -7,7 +7,7 @@
   [arXiv:2606.12394](https://arxiv.org/abs/2606.12394) (2026)
 
 - **Information thermodynamics in generalized probabilistic theories**  
-  <u>Koki Ono</u>, Shun Umekawa, and Hiroyasu Tajima  
+  <u>Koki Ono</u>, Shun Umekawa, Hiroyasu Tajima  
   [arXiv:2605.12331](https://arxiv.org/abs/2605.12331) (2026)
 
 - **Intersubjectivity as a principle determining physical observables and non-classicality**  
