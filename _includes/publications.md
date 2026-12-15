@@ -1,3 +1,7 @@
+- **Bayesian retrodiction singles out quantum theory**  
+  <u>Koki Ono</u>, Shun Umekawa  
+  [arXiv:2612.22818](https://arxiv.org/abs/2612.22818) (2026)
+
 - **Entropic derivations of composition rule, spectrality, and quantum theory from intersubjective observables**  
   Hayato Arai, <u>Koki Ono</u>, Shun Umekawa  
   [arXiv:2612.11629](https://arxiv.org/abs/2612.11629) (2026)
